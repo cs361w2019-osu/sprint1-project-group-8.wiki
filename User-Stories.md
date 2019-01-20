@@ -30,4 +30,4 @@
 
 16. As a player, I want to view hit/miss markers so I can see where my opponent has fired missiles and where I have fired missiles.
 
-
+17. As a player, I want to be able to play against a random AI so I can practice the game by myself.
