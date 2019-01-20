@@ -1,6 +1,6 @@
 1. As a player I want a 10 by 10 board on which ships and markers can be placed so that I can know where I am allowed to guess. 
 
-2. As a player I want to be able to place three ships somewhere on the board at the start of the game because I want to play the game.
+2. As a player I want to be able to place three ships somewhere on the board at the start of the game so that the opponent can have a target.
 
 3. As a player I want to have each of the three types of ships because I want to have variety in my gameplay.
 
