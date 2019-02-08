@@ -20,3 +20,11 @@
 ![Benjamin Geyer Design 2, also on: https://github.com/Ben-Geyer/cs361-images](https://github.com/Ben-Geyer/cs361-images/blob/master/Battleship%20Design%202%20(1).png)
   * **Design 3:** 
 ![Benjamin Geyer Design 3, also on: https://github.com/Ben-Geyer/cs361-images](https://github.com/Ben-Geyer/cs361-images/blob/master/Battleship%20Design%203%20(1).png)
+
+**Mateo Rey-Rosa**
+  * **Design 1:**
+![Mateo Rey-Rosa Design 1, also on: https://github.com/mreyrosa/pictures](https://github.com/mreyrosa/pictures/blob/master/IMG_2281.jpg)
+  * **Design 2:**
+![Mateo Rey-Rosa Design 2, also on: https://github.com/mreyrosa/pictures](https://github.com/mreyrosa/pictures/blob/master/IMG_2280.jpg)
+  * **Design 3:**
+![Mateo Rey-Rosa Design 3, also on: https://github.com/mreyrosa/pictures](https://github.com/mreyrosa/pictures/blob/master/IMG_2279.jpg)
