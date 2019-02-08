@@ -28,3 +28,11 @@
 ![Mateo Rey-Rosa Design 2, also on: https://github.com/mreyrosa/pictures](https://github.com/mreyrosa/pictures/blob/master/IMG_2280.jpg)
   * **Design 3:**
 ![Mateo Rey-Rosa Design 3, also on: https://github.com/mreyrosa/pictures](https://github.com/mreyrosa/pictures/blob/master/IMG_2279.jpg)
+
+**Chase Warren**
+ * **Design 1:**
+![Chase Warren Design 1, also on: https://imgur.com/a/wWqgYgx](https://i.imgur.com/GJ7f3HM.jpg)
+ * **Design 2:**
+![Chase Warren Design 2, also on: https://imgur.com/a/wWqgYgx](https://i.imgur.com/Mm4d68D.jpg)
+ * **Design 3:**
+![Chase Warren Design 3, also on: https://imgur.com/a/wWqgYgx](https://i.imgur.com/hPeJ02d.jpg)
