@@ -36,3 +36,11 @@
 ![Chase Warren Design 2, also on: https://imgur.com/a/wWqgYgx](https://i.imgur.com/Mm4d68D.jpg)
  * **Design 3:**
 ![Chase Warren Design 3, also on: https://imgur.com/a/wWqgYgx](https://i.imgur.com/hPeJ02d.jpg)
+
+**Sarun Pitaksuteephong (Mark)**
+ * **Design 1:**
+![Sarun Pitaksuteephong (Mark) Design 1, also on: https://github.com/SarunPitak/Pictures](https://github.com/SarunPitak/Pictures/blob/master/Battleship%20Design%20%231.jpg)
+ * **Design 2:**
+![Sarun Pitaksuteephong (Mark) Design 2, also on: https://github.com/SarunPitak/Pictures](https://github.com/SarunPitak/Pictures/blob/master/Battleship%20Design%20%232.jpg)
+ * **Design 3:**
+![Sarun Pitaksuteephong (Mark) Design 3, also on: https://github.com/SarunPitak/Pictures](https://github.com/SarunPitak/Pictures/blob/master/Battleship%20Design%20%233.jpg)
