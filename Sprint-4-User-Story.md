@@ -11,7 +11,7 @@
 **Story 3**
  * Card: As a player, I want to be able to move my ships after they are placed so I can strategize and confuse my opponent.
  * Conversation: Players can move all of the ships in their fleet up, down, left, or right by one square. During the move, all of the ships move at once. If a ship is at the edge it does not move. The fleet can only be moved twice and only after sinking two enemy ships. The move will not show on the opponents display (hit markers will not move).
- * Confirmation: Test that all ships are moved the correct direction, test that ships on the edge to not move over the edge, test that the fleet can only be moved twice, test that the fleet can only be moved after two ships are sunk, test that none of the hit markers for the opponent move.
+ * Confirmation: Test that all ships are moved the correct direction, test that each ship only moves one square, test that ships on the edge to not move over the edge, test that the fleet can only be moved twice, test that the fleet can only be moved after two ships are sunk, test that none of the hit markers for the opponent move.
 
 **Story 4**
  * Card: As a player, I want to be able to attack squares that I hit twice under certain conditions so that I can hit submerged submarines and ships that have moved. 
