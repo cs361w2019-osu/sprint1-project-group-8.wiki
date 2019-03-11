@@ -1,4 +1,4 @@
-# UML Sequence 
+# UML Sequence Diagram (After)
 ### Drawn by Benjamin Geyer
 
 **Diagram:**
