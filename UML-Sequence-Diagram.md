@@ -19,7 +19,7 @@ Note that the main function calls are listed in the diagram, however some more t
 ### Drawn by Chase Warren
 
 **Diagram:**
-![UML Class_Before Diagram](https://imgur.com/vPVAavS)
+![UML Class_Before Diagram](https://i.imgur.com/vPVAavS.jpg?1)
 
 **Key:**
 Listed within the diagram at the bottom of the page.
