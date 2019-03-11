@@ -14,3 +14,12 @@ This diagram follows the same format as the examples in the lecture slides, howe
  * Actors/models: Labeled vertical dashed line.
 
 Note that the main function calls are listed in the diagram, however some more trivial ones are left out to prevent clutter.
+
+# UML Class (Before) 
+### Drawn by Chase Warren
+
+**Diagram:**
+![UML Class_Before Diagram](https://imgur.com/a/VA4TZzU)
+
+**Key:**
+Listed within the diagram at the bottom of the page.
