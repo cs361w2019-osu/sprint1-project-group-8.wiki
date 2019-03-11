@@ -32,3 +32,11 @@ Listed within the diagram at the bottom of the page.
 
 **Key:**
 Each box represents a state. Each arrow represents the possible actions that can result in a change in state. Each arrow is accompanied by a condition that allows for said state change.
+
+# UML Structure Diagram (After)
+### Drawn by Sarun Pitaksuteephong (Mark)
+
+**Diagram:**
+![UML Structure After Diagram](https://github.com/SarunPitak/Pictures/blob/master/UML%20Structure%20Diagram%20(After).png)
+
+**Key:** Labeled in the diagram itself.
