@@ -23,3 +23,12 @@ Note that the main function calls are listed in the diagram, however some more t
 
 **Key:**
 Listed within the diagram at the bottom of the page.
+
+# UML State Diagram (After) 
+### Drawn by Mateo Rey-Rpsa
+
+**Diagram:**
+![UML State Diagram](https://github.com/mreyrosa/pictures/blob/master/CS%20361%20Sprint%204.PNG)
+
+**Key:**
+Each box represents a state. Each arrow represents the possible actions that can result in a change in state. Each arrow is accompanied by a condition that allows for said state change.
